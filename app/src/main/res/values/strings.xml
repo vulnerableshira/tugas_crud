@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Tugas_crud</string>
+    <string name="back">Back</string>
+    <string name="all_dictionary_entries">All Dictionary Entries</string>
+    <string name="no_entries_found">No entries found</string>
+    <string name="edit_selected">Edit Selected</string>
+    <string name="delete_selected">Delete Selected</string>
+</resources>
